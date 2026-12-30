@@ -1,128 +1,60 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weatherproof | Go out anyway</title>
+<meta name="description" content="A boot page where the weather gets worse as you scroll and the boot stays dry.">
+<link rel="icon" href="img/white.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Weatherproof</a>
+  <nav aria-label="Main"><a href="#make">The weather</a><a href="#menu">Boots</a><a href="#about">Inside</a><a href="#find">Wax</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="flakes" aria-hidden="true"><i style="--x:0%;--y:0%;--s:5px;--t:9s"></i><i style="--x:41%;--y:67%;--s:9px;--t:12s"></i><i style="--x:82%;--y:34%;--s:13px;--t:15s"></i><i style="--x:23%;--y:1%;--s:17px;--t:18s"></i><i style="--x:64%;--y:68%;--s:5px;--t:21s"></i><i style="--x:5%;--y:35%;--s:9px;--t:9s"></i><i style="--x:46%;--y:2%;--s:13px;--t:12s"></i><i style="--x:87%;--y:69%;--s:17px;--t:15s"></i><i style="--x:28%;--y:36%;--s:5px;--t:18s"></i><i style="--x:69%;--y:3%;--s:9px;--t:21s"></i><i style="--x:10%;--y:70%;--s:13px;--t:9s"></i><i style="--x:51%;--y:37%;--s:17px;--t:12s"></i><i style="--x:92%;--y:4%;--s:5px;--t:15s"></i><i style="--x:33%;--y:71%;--s:9px;--t:18s"></i><i style="--x:74%;--y:38%;--s:13px;--t:21s"></i><i style="--x:15%;--y:5%;--s:17px;--t:9s"></i><i style="--x:56%;--y:72%;--s:5px;--t:12s"></i><i style="--x:97%;--y:39%;--s:9px;--t:15s"></i><i style="--x:38%;--y:6%;--s:13px;--t:18s"></i><i style="--x:79%;--y:73%;--s:17px;--t:21s"></i><i style="--x:20%;--y:40%;--s:5px;--t:9s"></i><i style="--x:61%;--y:7%;--s:9px;--t:12s"></i><i style="--x:2%;--y:74%;--s:13px;--t:15s"></i><i style="--x:43%;--y:41%;--s:17px;--t:18s"></i><i style="--x:84%;--y:8%;--s:5px;--t:21s"></i><i style="--x:25%;--y:75%;--s:9px;--t:9s"></i><i style="--x:66%;--y:42%;--s:13px;--t:12s"></i><i style="--x:7%;--y:9%;--s:17px;--t:15s"></i><i style="--x:48%;--y:76%;--s:5px;--t:18s"></i><i style="--x:89%;--y:43%;--s:9px;--t:21s"></i><i style="--x:30%;--y:10%;--s:13px;--t:9s"></i><i style="--x:71%;--y:77%;--s:17px;--t:12s"></i><i style="--x:12%;--y:44%;--s:5px;--t:15s"></i><i style="--x:53%;--y:11%;--s:9px;--t:18s"></i></div><div class="drift" aria-hidden="true"></div>
+  <h1><span><i>Go out</i></span> <span><i>anyway</i></span></h1>
+  <div class="prod"><img src="img/white.webp" alt="A tall white and black winter boot" width="985" height="847"></div>
+  <div class="say"><p>Three boots for the months when everybody else stays on the sofa.</p><a class="btn" href="#menu">See the boots</a></div>
+</div></section>
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="wx"><div class="fall"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><img class="boot" src="img/white.webp" alt="" width="985" height="847"><i class="ground"></i><b id="temp">+6°</b></div></div>
+  <div><h2>It gets worse</h2><ol id="steps">
+    <li><h3>Rain</h3><p>The knit is tight. Water sits on top and looks silly.</p></li>
+    <li><h3>Wind</h3><p>A high collar, so nothing gets in from above.</p></li>
+    <li><h3>Snow</h3><p>Wide lugs that throw it out again behind you.</p></li>
+    <li><h3>Ice</h3><p>Soft rubber. It holds on when the pavement gives up.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css" crossorigin="">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Boots</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Nike - Responsive Shoe Website</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         <nav class="nav container">
-            <a href="#" class="nav__logo">
-               <img src="assets/img/logo.svg" alt="image logo">
-            </a>
-
-            <div id="nav-menu" class="nav__menu">
-               <ul class="nav__list">
-                  <li class="nav__item">
-                     <a href="#" class="nav__link">Men</a>
-                  </li>
-                  <li class="nav__item">
-                     <a href="#" class="nav__link">Women</a>
-                  </li>
-                  <li class="nav__item">
-                     <a href="#" class="nav__link">Popular</a>
-                  </li>
-                  <li class="nav__item">
-                     <a href="#" class="nav__link">Trend</a>
-                  </li>
-               </ul>
-
-               <!-- Close button -->
-               <div class="nav__close" id="nav-close">
-                  <i class="ri-close-line"></i>
-               </div>
-            </div>
-
-            <!-- Toggle button -->
-            <div class="nav__toggle" id="nav-toggle">
-               <i class="ri-apps-2-fill"></i>
-            </div>
-         </nav>
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main>
-         <!--==================== HOME ====================-->
-         <section class="home">
-            <div class="home__container container">
-               <div class="home__data">
-                  <h2 class="home__subtitle">NIKE</h2>
-
-                  <h1 class="home__title">
-                     LUPINEK <br>
-                     FLYKNIT <br>
-                     ACG
-                  </h1>
-
-                  <p class="home__description">
-                     Designed to withstand the rigors of adverse 
-                     conditions, the Nike ACC Flyknit Lupinek combines 
-                     flyknit, Flywire and a water-resistant Defender 
-                     Repellent system in the upper.
-                  </p>
-
-                  <a href="#" class="home__button">BUY NOW</a>
-               </div>
-
-               <div class="home__images">
-                  <div class="home__circle"></div>
-
-                  <div class="home__swiper swiper">
-                     <div class="swiper-wrapper">
-                        <article class="home__article swiper-slide">
-                           <img src="assets/img/shoe-1.png" alt="shoe 1" class="home__shoe">
-                        </article>
-
-                        <article class="home__article swiper-slide">
-                           <img src="assets/img/shoe-2.png" alt="shoe 2" class="home__shoe">
-                        </article>
-
-                        <article class="home__article swiper-slide">
-                           <img src="assets/img/shoe-3.png" alt="shoe 3" class="home__shoe">
-                        </article>
-                     </div>
-                  </div>
-
-                  <!-- Pagination -->
-                  <div class="swiper-pagination"></div>
-               </div>
-
-               <div class="home__social">
-                  <a href="https://www.facebook.com/" target="_blank" class="home__social-link">
-                     <i class="ri-facebook-circle-fill"></i>
-                  </a>
-
-                  <a href="https://www.instagram.com/" target="_blank" class="home__social-link">
-                     <i class="ri-instagram-fill"></i>
-                  </a>
-
-                  <a href="https://www.youtube.com/" target="_blank" class="home__social-link">
-                     <i class="ri-youtube-fill"></i>
-                  </a>
-               </div>
-            </div>
-         </section>
-      </main>
-
-      <!--=============== SWIPER JS ===============-->
-      <script src="assets/js/swiper-bundle.min.js"></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Dry on the inside</h2><p class="rise">A thin sock is built in. You cannot see it, but it is the reason you will still be in a good mood at four.</p><p class="rise">Light enough to run for the bus. Warm enough to miss it.</p></div>
+  <div class="pic2 rise"><img src="img/black.webp" alt="A tall black winter boot" width="962" height="833" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/brown.webp" alt="A tall brown winter boot" width="977" height="813" loading="lazy"></div>
+  <div><h2 class="rise">Once a year, some wax</h2><p class="rise">Warm it in your hands, rub it in, leave them by the door overnight. That is all the care they want.</p><p class="rise"><a class="btn" href="#menu">Choose a pair</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(19vw,304px)"><span style="--i:0">O</span><span style="--i:1">u</span><span style="--i:2">t</span><span style="--i:3">s</span><span style="--i:4">i</span><span style="--i:5">d</span><span style="--i:6">e</span></p><div class="wrap foot"><p>Close the door, it is cold.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>

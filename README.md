@@ -1,16 +1,20 @@
-# 👟 Responsive Shoes Landing Page
+# Weatherproof
 
-Nike is the world's leading supplier of athletic shoes, apparel, equipment, and accessories. Nike's mission is to bring inspiration and innovation to every athlete in the world. Nike believes that everyone is an athlete, and that everyone deserves the opportunity to reach their full potential.
+A winter boot website where the weather gets worse as you scroll It works on phones and computers.
 
-## What List Features
-- Responsive Shoe Website Design Using HTML CSS & JavaScript
-- Contains slider images with Swiper Js library.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-<b>DIFFICULTY</b>
-`Medium`
+## Run it
 
-💙 Thanks to see more my portfolio and like this.
+Open `index.html` in a browser. There is nothing to install.
 
-![preview img](/preview.png)
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Responsive Shoes Landing Page (the original names no author) The page, styles and scripts were rewritten; the images come from the original.
